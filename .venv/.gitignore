@@ -1,0 +1,17 @@
+.streamlit/secrets.toml
+
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Private API keys
+.streamlit/secrets.toml
+
+# Local database and user data
+DATA/app.db
+DATA/users.txt
